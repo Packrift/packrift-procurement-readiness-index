@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "generated_at": "2026-05-31T19:33:09.780Z",
+    "source": "Packrift Merchant Center product export",
+    "source_file": "Packrift Merchant Center product export snapshot",
+    "total_source_products": 12929,
+    "eligible_rows": 12929,
+    "published_sku_pages": 1200,
+    "product_type_pages": 19,
+    "price_band_pages": 4,
+    "in_stock_rows": 1200,
+    "rows_with_gtin": 1200,
+    "rows_with_shipping_weight": 1200
+  },
+  "url_count": 1242,
+  "sample_urls": [
+    "https://packrift-procurement-readiness-index.vercel.app/",
+    "https://packrift-procurement-readiness-index.vercel.app/data/",
+    "https://packrift-procurement-readiness-index.vercel.app/data/readiness-index.json",
+    "https://packrift-procurement-readiness-index.vercel.app/data/readiness-index.jsonl",
+    "https://packrift-procurement-readiness-index.vercel.app/data/readiness-index.csv",
+    "https://packrift-procurement-readiness-index.vercel.app/data/field-dictionary.csv",
+    "https://packrift-procurement-readiness-index.vercel.app/data/stats.json",
+    "https://packrift-procurement-readiness-index.vercel.app/metadata.json",
+    "https://packrift-procurement-readiness-index.vercel.app/datapackage.json",
+    "https://packrift-procurement-readiness-index.vercel.app/dcat.jsonld",
+    "https://packrift-procurement-readiness-index.vercel.app/datacite.json",
+    "https://packrift-procurement-readiness-index.vercel.app/CITATION.cff",
+    "https://packrift-procurement-readiness-index.vercel.app/checksums.sha256",
+    "https://packrift-procurement-readiness-index.vercel.app/openapi.json",
+    "https://packrift-procurement-readiness-index.vercel.app/.well-known/openapi.json",
+    "https://packrift-procurement-readiness-index.vercel.app/.well-known/ai-plugin.json",
+    "https://packrift-procurement-readiness-index.vercel.app/agent-manifest.json",
+    "https://packrift-procurement-readiness-index.vercel.app/.well-known/agent-manifest.json",
+    "https://packrift-procurement-readiness-index.vercel.app/llms.txt",
+    "https://packrift-procurement-readiness-index.vercel.app/sku/b852ssrtt-00-kraft-bubble-mailers-10x5-self-seal-case-180/"
+  ]
+}

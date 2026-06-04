@@ -1,0 +1,13 @@
+# Packrift Procurement Readiness Index
+
+Public URL: https://packrift-procurement-readiness-index.vercel.app/
+
+This Packrift-owned public data asset summarizes 1200 packaging SKUs for buyer and AI-agent procurement readiness. It includes SKU, product type, availability, GTIN presence, public product URL, price band, shipping weight band, and a simple readiness score. Internal commercial fields are excluded.
+
+Key files:
+- https://packrift-procurement-readiness-index.vercel.app/data/readiness-index.json
+- https://packrift-procurement-readiness-index.vercel.app/data/readiness-index.jsonl
+- https://packrift-procurement-readiness-index.vercel.app/data/readiness-index.csv
+- https://packrift-procurement-readiness-index.vercel.app/metadata.json
+- https://packrift-procurement-readiness-index.vercel.app/openapi.json
+- https://packrift-procurement-readiness-index.vercel.app/.well-known/agent-manifest.json

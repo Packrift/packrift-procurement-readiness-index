@@ -1,0 +1,58 @@
+{
+  "package_id": "current-procurement-readiness-index-github-source-2026-06-04-0730-utc",
+  "generated_at_utc": "2026-06-04T07:24:05Z",
+  "canonical_index": "https://packrift-procurement-readiness-index.vercel.app/",
+  "github_repo": "https://github.com/Packrift/packrift-procurement-readiness-index",
+  "source_dataset": "Packrift Merchant Center product export snapshot",
+  "counts": {
+    "files_before_summary_receipts": 1250,
+    "html_files_before_summary_receipts": 1225,
+    "total_sitemap_urls": 1242,
+    "sku_pages": 1200,
+    "product_type_pages": 19,
+    "price_band_pages": 4,
+    "data_urls": 6,
+    "well_known_urls": 3,
+    "root_urls": 1,
+    "sidecar_urls": 9,
+    "jsonl_rows": {
+      "data/readiness-index.jsonl": 1200
+    },
+    "csv_lines": {
+      "data/field-dictionary.csv": 10,
+      "data/readiness-index.csv": 1201
+    }
+  },
+  "public_boundary": {
+    "includes": [
+      "HTML pages",
+      "public data files",
+      "sitemap/robots/llms",
+      "OpenAPI and agent metadata",
+      "dataset metadata",
+      "checksums",
+      "IndexNow key files"
+    ],
+    "excludes": [
+      "deployment state",
+      "local build/probe/verifier output",
+      "submission receipts",
+      "credentials",
+      "secrets",
+      "customer/order/cart/payment data",
+      "supplier costs",
+      "margins",
+      "private freight quotes",
+      "local filesystem paths"
+    ]
+  },
+  "representative_files": [
+    "README.md",
+    "index.html",
+    "sitemap.xml",
+    "data/readiness-index.json",
+    "data/readiness-index.jsonl",
+    "data/readiness-index.csv",
+    "data/stats.json"
+  ]
+}
